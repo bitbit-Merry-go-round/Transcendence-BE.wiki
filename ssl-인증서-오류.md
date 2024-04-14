@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/35716271/django-call-https-ssl-certificate-verify-failed-certificate-verify-failed
